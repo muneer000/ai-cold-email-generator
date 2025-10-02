@@ -1,0 +1,17 @@
+# Python virtual environment folder
+venv/
+myenv/
+
+# ChromaDB data folder
+db/
+
+# Secret API keys file
+.env
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# OS-specific files
+.DS_Store
+Thumbs.db
